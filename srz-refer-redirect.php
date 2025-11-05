@@ -3,7 +3,7 @@
  * Plugin Name: SRZ Refer Redirect
  * Plugin URI: https://github.com/sohagsrz/srz-refer-redirect
  * Description: Advanced redirect plugin with referrer-based, domain replacement, URL parameter, and Facebook traffic redirects.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Md Sohag Islam
  * Author URI: https://github.com/sohagsrz
  * Requires at least: 5.0
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('SRZ_REFER_REDIRECT_VERSION', '1.0.0');
+define('SRZ_REFER_REDIRECT_VERSION', '1.0.1');
 define('SRZ_REFER_REDIRECT_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('SRZ_REFER_REDIRECT_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('SRZ_REFER_REDIRECT_PLUGIN_BASENAME', plugin_basename(__FILE__));

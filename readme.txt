@@ -3,7 +3,7 @@ Contributors: sohagsrz
 Tags: redirect, referrer, facebook, url redirect, domain redirect, traffic redirect, seo
 Requires at least: 5.0
 Tested up to: 6.6
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -110,6 +110,11 @@ Yes, the plugin works with WordPress multisite installations. Each site can have
 7. URL parameter redirect configuration
 
 == Changelog ==
+
+= 1.0.1 =
+* Fix: Resolved nonce verification issue causing "expired link" error when saving settings
+* Fix: Removed duplicate nonce field in settings form
+* Fix: Updated register_setting to use proper array format
 
 = 1.0.0 =
 * Initial release
