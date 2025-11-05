@@ -17,18 +17,15 @@ class SRZ_Refer_Redirect_Admin_Settings {
     public function render() {
         $options = get_option('srz_refer_redirect_options', array());
         
-        // Handle form submission
-        if (isset($_POST['srz_refer_redirect_submit'])) {
-            check_admin_referer('srz_refer_redirect_settings');
-        }
-        
         ?>
         <div class="wrap srz-refer-redirect-settings">
             <h1><?php echo esc_html(get_admin_page_title()); ?></h1>
             
             <form method="post" action="options.php" id="srz-refer-redirect-form">
-                <?php settings_fields('srz_refer_redirect_options'); ?>
-                <?php wp_nonce_field('srz_refer_redirect_settings'); ?>
+                <?php 
+                settings_fields('srz_refer_redirect_options');
+                // settings_fields already includes nonce verification
+                ?>
                 
                 <!-- Tab Navigation -->
                 <div class="srz-tab-nav">

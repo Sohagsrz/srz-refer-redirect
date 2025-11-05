@@ -159,7 +159,14 @@ class SRZ_Refer_Redirect {
      * Register settings
      */
     public function register_settings() {
-        register_setting('srz_refer_redirect_options', 'srz_refer_redirect_options', array($this, 'sanitize_settings'));
+        register_setting(
+            'srz_refer_redirect_options',
+            'srz_refer_redirect_options',
+            array(
+                'sanitize_callback' => array($this, 'sanitize_settings'),
+                'default' => array(),
+            )
+        );
     }
     
     /**
