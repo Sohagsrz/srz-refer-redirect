@@ -118,6 +118,21 @@ class SRZ_Refer_Redirect_Admin_Settings {
                                             </p>
                                         </td>
                                     </tr>
+                                    <tr>
+                                        <th scope="row">
+                                            <label for="facebook_ignore_fbclid"><?php _e('Ignore When fbclid Present', 'srz-refer-redirect'); ?></label>
+                                        </th>
+                                        <td>
+                                            <label class="srz-toggle-switch">
+                                                <input type="checkbox" id="facebook_ignore_fbclid" name="srz_refer_redirect_options[facebook_ignore_fbclid]" value="1" <?php checked(isset($options['facebook_ignore_fbclid']) && $options['facebook_ignore_fbclid'] === '1'); ?>>
+                                                <span class="srz-toggle-slider"></span>
+                                            </label>
+                                            <p class="description">
+                                                <span class="dashicons dashicons-info"></span>
+                                                <?php _e('If enabled, the Facebook redirect will be ignored when the URL contains the fbclid parameter (Facebook Click ID). This is useful when you want to track Facebook clicks separately.', 'srz-refer-redirect'); ?>
+                                            </p>
+                                        </td>
+                                    </tr>
                                 </table>
                             </div>
                         </div>

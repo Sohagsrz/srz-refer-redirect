@@ -71,6 +71,14 @@ class SRZ_Refer_Redirect_Handler {
             return false;
         }
         
+        // Check if we should ignore redirect when fbclid parameter is present
+        if (!empty($this->options['facebook_ignore_fbclid']) && $this->options['facebook_ignore_fbclid'] === '1') {
+            $fbclid = isset($_GET['fbclid']) ? sanitize_text_field(wp_unslash($_GET['fbclid'])) : '';
+            if (!empty($fbclid)) {
+                return false;
+            }
+        }
+        
         $referrer = $this->get_referrer();
         
         if (!$this->is_facebook_referrer($referrer)) {

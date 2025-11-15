@@ -3,7 +3,7 @@ Contributors: sohagsrz
 Tags: redirect, referrer, facebook, url redirect, domain redirect, traffic redirect, seo
 Requires at least: 5.0
 Tested up to: 6.6
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -110,6 +110,11 @@ Yes, the plugin works with WordPress multisite installations. Each site can have
 7. URL parameter redirect configuration
 
 == Changelog ==
+
+= 1.0.2 =
+* Added: Facebook redirect ignore option when fbclid parameter is present
+* Added: New setting "Ignore When fbclid Present" in Facebook tab
+* Allows tracking Facebook clicks separately while redirecting other Facebook traffic
 
 = 1.0.1 =
 * Fix: Resolved nonce verification issue causing "expired link" error when saving settings

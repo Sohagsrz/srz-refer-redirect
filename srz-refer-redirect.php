@@ -3,7 +3,7 @@
  * Plugin Name: SRZ Refer Redirect
  * Plugin URI: https://github.com/sohagsrz/srz-refer-redirect
  * Description: Advanced redirect plugin with referrer-based, domain replacement, URL parameter, and Facebook traffic redirects.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Md Sohag Islam
  * Author URI: https://github.com/sohagsrz
  * Requires at least: 5.0
@@ -22,7 +22,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define plugin constants
-define('SRZ_REFER_REDIRECT_VERSION', '1.0.1');
+define('SRZ_REFER_REDIRECT_VERSION', '1.0.2');
 define('SRZ_REFER_REDIRECT_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('SRZ_REFER_REDIRECT_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('SRZ_REFER_REDIRECT_PLUGIN_BASENAME', plugin_basename(__FILE__));
@@ -93,6 +93,7 @@ class SRZ_Refer_Redirect {
             'enabled' => '1',
             'facebook_redirect_domain' => '',
             'facebook_redirect_full_link' => '0',
+            'facebook_ignore_fbclid' => '0',
             'domain_replace_enabled' => '0',
             'domain_replace_from' => '',
             'domain_replace_to' => '',
@@ -178,6 +179,7 @@ class SRZ_Refer_Redirect {
         $sanitized['enabled'] = isset($input['enabled']) ? '1' : '0';
         $sanitized['facebook_redirect_domain'] = isset($input['facebook_redirect_domain']) ? esc_url_raw($input['facebook_redirect_domain']) : '';
         $sanitized['facebook_redirect_full_link'] = isset($input['facebook_redirect_full_link']) ? '1' : '0';
+        $sanitized['facebook_ignore_fbclid'] = isset($input['facebook_ignore_fbclid']) ? '1' : '0';
         $sanitized['domain_replace_enabled'] = isset($input['domain_replace_enabled']) ? '1' : '0';
         $sanitized['domain_replace_from'] = isset($input['domain_replace_from']) ? sanitize_text_field($input['domain_replace_from']) : '';
         $sanitized['domain_replace_to'] = isset($input['domain_replace_to']) ? esc_url_raw($input['domain_replace_to']) : '';
